@@ -1,0 +1,16 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: solarroof-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: solarroof
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password123
+    ports:
+      - "5432:5432"
+    volumes:
+      - solarroof_pgdata:/var/lib/postgresql/data
+
+volumes:
+  solarroof_pgdata:

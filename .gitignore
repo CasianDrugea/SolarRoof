@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+appsettings.Development.json
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Environment & IDE
+.env
+.vscode/
